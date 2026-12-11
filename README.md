@@ -1,11 +1,12 @@
 <div align="center">
   <a href="https://www.hanmediafactory.com">
-    <img src="https://www.hanmediafactory.com/assets/han-social-card.png" alt="HAN Media Factory — We build brands people trust" width="840" />
+    <img src="https://www.hanmediafactory.com/assets/han-social-card.png" alt="HAN Media Factory" width="840" />
   </a>
 
   <h1>HAN Media Factory</h1>
-  <p><strong>Where Business Becomes Brand.</strong></p>
-  <p>Brand strategy, creative production, cinematic websites and custom software.</p>
+  <p><strong>Your Business. Built Different.</strong></p>
+  <p>Everything Your Business Needs to Grow.</p>
+  <p>From Reels to Revenue. From Websites to Workflows.</p>
 
   <p>
     <a href="https://www.hanmediafactory.com">Website</a> ·
@@ -15,7 +16,7 @@
   </p>
 </div>
 
-## Built around the business
+## Your All-in-One Digital Partner.
 
 HAN Media Factory is a Hyderabad-based studio connecting brand strategy, creative
 direction and technology. We bring a business's identity, communication and digital
@@ -27,6 +28,7 @@ experience together through purposeful design and engineering.
 - **Digital marketing and social media** — content and channel planning around business goals.
 - **Content and video production** — creative direction, visual storytelling, shooting and editing.
 - **Websites and custom software** — responsive digital experiences and business workflows.
+- **AI automation** — enquiry routing, follow-up and workflow pilots with staff handover.
 
 ### The people behind HAN
 
